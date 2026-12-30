@@ -17,3 +17,7 @@ DAY 2
 - Process Management( ps, ps aux, grep, top, htop, kill ,kill -9)
 - Service Management ( systemctl start service, restart, enable, disable, status)
   
+DAY 3
+- Environment variables, path and bashrc
+- Archiving and compression(tar, zip, unzip, gzip, gunzip)
+  
